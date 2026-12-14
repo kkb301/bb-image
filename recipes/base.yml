@@ -36,7 +36,6 @@ modules:
         - google-noto-sans-javanese-fonts
         - google-noto-sans-sundanese-fonts
         - grub2-tools-extra
-        - heif-pixbuf-loader
         - htop
         - just
         - libcamera-gstreamer
