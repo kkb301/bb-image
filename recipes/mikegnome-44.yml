@@ -4,7 +4,7 @@ name: mikegnome-44-1
 description: Gnome image based on Silverblue.
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/ublue-os/silverblue-main
+base-image: quay.io/fedora-ostree-desktops/silverblue
 image-version: 45 # latest is also supported if you want new updates ASAP
 
 # module configuration, executed in order
@@ -17,12 +17,46 @@ modules:
 
   - type: dnf
   
-    optfix:
-    - nordvpn-gui
+    #optfix:
+    #- nordvpn-gui
     #- Mullvad VPN  
     
     install:
        packages:
+         - alsa-firmware
+         - distrobox
+         - ffmpegthumbnailer
+         - flatpak-spawn
+         - fuse
+         - fzf
+         - grub2-tools-extra
+         - htop
+         - just
+         - libcamera-gstreamer
+         - libcamera-tools
+         - libimobiledevice-utils
+         - libratbag-ratbagd
+         - libva-utils
+         - lshw
+         - net-tools
+         - openrgb-udev-rules
+         - pam-u2f
+         - pam_yubico
+         - pamu2fcfg
+         - powerstat
+         - smartmontools
+         - solaar-udev
+         - squashfs-tools
+         - symlinks
+         - tcpdump
+         - tmux
+         - traceroute
+         - vim
+         - yubikey-manager
+         - adw-gtk3-theme
+         - gvfs-nfs
+         - ibus-unikey
+         - ibus-mozc 
          - backintime-qt
          - Thunar
          - thunar-media-tags-plugin
@@ -53,6 +87,7 @@ modules:
     remove:
        packages:
          - gnome-software
+         - gnome-software-rpm-ostree
   
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
 
