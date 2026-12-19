@@ -66,8 +66,8 @@ modules:
         - firewall-config
         - wavemon
         - waydroid
-        - backintime-qt
-        - https://mega.nz/linux/repo/Fedora_%OS_VERSION%/x86_64/megasync-Fedora_%OS_VERSION%.x86_64.rpm
+        #- backintime-qt
+        #- https://mega.nz/linux/repo/Fedora_%OS_VERSION%/x86_64/megasync-Fedora_%OS_VERSION%.x86_64.rpm
        
       
     remove:
