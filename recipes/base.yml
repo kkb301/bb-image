@@ -53,11 +53,11 @@ modules:
         - tmux
         - traceroute
         - vim
-        - yubikey-manager
+        #- yubikey-manager
         - adw-gtk3-theme
         - gvfs-nfs
-        - ibus-unikey
-        - ibus-mozc       
+        #- ibus-unikey
+        #- ibus-mozc 
         - qemu
         - virt-manager
         - virt-viewer
